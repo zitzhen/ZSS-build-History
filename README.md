@@ -19,6 +19,7 @@ The same logs are also served over HTTPS under the apt repository at
 
 | Run | Date (UTC) | Packages | Release |
 | --- | --- | ---: | --- |
+| [`2026-12-03-47122795001/`](https://github.com/zitzhen/ZSS-build-History/tree/main/2026-12-03-47122795001) | 2026-12-03 | 2 | [release](https://github.com/zitzhen/ZSS-build-History/releases/tag/2026-12-03-47122795001) |
 | [`2026-12-02-46903639667/`](https://github.com/zitzhen/ZSS-build-History/tree/main/2026-12-02-46903639667) | 2026-12-02 | 2 | [release](https://github.com/zitzhen/ZSS-build-History/releases/tag/2026-12-02-46903639667) |
 
 Each release named after a run carries that run's log files and the
