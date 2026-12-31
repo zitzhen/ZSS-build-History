@@ -1,0 +1,345 @@
+zhento-Software-Source build log
+upstream : https://github.com/zitzhen/patchsplit
+request  : (default branch)
+arch     : arm64
+started  : 2026-12-31 18:55:31 UTC
+host     : Linux 7.0.0-1024-azure aarch64
+runner   : Linux/ARM64
+commit   : cb5bce99d1e88f4020fce434bd21f764e54feb4c
+run      : https://github.com/zitzhen/zhento-Software-Source/actions/runs/53020787144
+--------------------------------------------------------------------------
+Cloning https://github.com/zitzhen/patchsplit
+Refreshing package indexes
+Installing build dependencies for https://github.com/zitzhen/patchsplit
+dpkg-buildpackage: info: source package patchsplit-build-deps
+dpkg-buildpackage: info: source version 1.5.2-1~ubuntu26.04.1
+dpkg-buildpackage: info: source distribution unstable
+dpkg-buildpackage: info: source changed by Equivs Dummy Package Generator <root@runnervm8av96.zvhmk04sgxhulg0wqlkfab3pre.xx.internal.cloudapp.net>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture arm64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/patchsplit-build-deps/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'patchsplit-build-deps' in '../patchsplit-build-deps_1.5.2-1~ubuntu26.04.1_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../patchsplit-build-deps_1.5.2-1~ubuntu26.04.1_arm64.buildinfo
+ dpkg-genchanges --build=binary -O../patchsplit-build-deps_1.5.2-1~ubuntu26.04.1_arm64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+
+The package has been created.
+Attention, the package has been created in the current directory,
+not in ".." as indicated by the message above!
+Selecting previously unselected package patchsplit-build-deps.
+(Reading database ... 183141 files and directories currently installed.)
+Preparing to unpack patchsplit-build-deps_1.5.2-1~ubuntu26.04.1_all.deb ...
+Unpacking patchsplit-build-deps (1.5.2-1~ubuntu26.04.1) ...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Correcting dependencies... Done
+Solving dependencies...
+The following additional packages will be installed:
+  build-essential cargo cargo-1.93 dh-cargo dh-cargo-tools libgit2-1.9
+  librust-proc-macro2-dev librust-quote-dev librust-syn-dev
+  librust-thiserror-dev librust-thiserror-impl-dev librust-unicode-ident-dev
+  libstd-rust-1.93 libstd-rust-1.93-dev rustc rustc-1.93
+Suggested packages:
+  cargo-1.93-doc cargo-auditable
+The following NEW packages will be installed:
+  build-essential cargo cargo-1.93 dh-cargo dh-cargo-tools libgit2-1.9
+  librust-proc-macro2-dev librust-quote-dev librust-syn-dev
+  librust-thiserror-dev librust-thiserror-impl-dev librust-unicode-ident-dev
+  libstd-rust-1.93 libstd-rust-1.93-dev rustc rustc-1.93
+0 upgraded, 16 newly installed, 0 to remove and 111 not upgraded.
+1 not fully installed or removed.
+Need to get 79.3 MB of archives.
+After this operation, 320 MB of additional disk space will be used.
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main arm64 build-essential arm64 12.12ubuntu2.26.04.2 [5158 B]
+Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 libstd-rust-1.93 arm64 1.93.1+dfsg-0ubuntu6 [20.7 MB]
+Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 libstd-rust-1.93-dev arm64 1.93.1+dfsg-0ubuntu6 [44.7 MB]
+Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 rustc-1.93 arm64 1.93.1+dfsg-0ubuntu6 [5746 kB]
+Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 rustc arm64 1.93.1ubuntu1 [3810 B]
+Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main arm64 libgit2-1.9 arm64 1.9.1+ds-1ubuntu1.3 [565 kB]
+Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 cargo-1.93 arm64 1.93.1+dfsg-0ubuntu6 [7107 kB]
+Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 cargo arm64 1.93.1ubuntu1 [2246 B]
+Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 dh-cargo-tools all 33ubuntu3 [5556 B]
+Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main arm64 dh-cargo all 33ubuntu3 [9098 B]
+Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe arm64 librust-unicode-ident-dev arm64 1.0.13-1 [38.5 kB]
+Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe arm64 librust-proc-macro2-dev arm64 1.0.101-1build1 [46.5 kB]
+Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/universe arm64 librust-quote-dev arm64 1.0.40-1 [29.8 kB]
+Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe arm64 librust-syn-dev arm64 2.0.105-1build1 [229 kB]
+Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/universe arm64 librust-thiserror-impl-dev arm64 2.0.17-1 [22.1 kB]
+Get:17 http://azure.archive.ubuntu.com/ubuntu resolute/universe arm64 librust-thiserror-dev arm64 2.0.17-1 [29.5 kB]
+Fetched 79.3 MB in 33s (2371 kB/s)
+Selecting previously unselected package build-essential.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 183145 files and directories currently installed.)
+Preparing to unpack .../00-build-essential_12.12ubuntu2.26.04.2_arm64.deb ...
+Unpacking build-essential (12.12ubuntu2.26.04.2) ...
+Selecting previously unselected package libstd-rust-1.93:arm64.
+Preparing to unpack .../01-libstd-rust-1.93_1.93.1+dfsg-0ubuntu6_arm64.deb ...
+Unpacking libstd-rust-1.93:arm64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package libstd-rust-1.93-dev:arm64.
+Preparing to unpack .../02-libstd-rust-1.93-dev_1.93.1+dfsg-0ubuntu6_arm64.deb ...
+Unpacking libstd-rust-1.93-dev:arm64 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc-1.93.
+Preparing to unpack .../03-rustc-1.93_1.93.1+dfsg-0ubuntu6_arm64.deb ...
+Unpacking rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package rustc.
+Preparing to unpack .../04-rustc_1.93.1ubuntu1_arm64.deb ...
+Unpacking rustc (1.93.1ubuntu1) ...
+Selecting previously unselected package libgit2-1.9:arm64.
+Preparing to unpack .../05-libgit2-1.9_1.9.1+ds-1ubuntu1.3_arm64.deb ...
+Unpacking libgit2-1.9:arm64 (1.9.1+ds-1ubuntu1.3) ...
+Selecting previously unselected package cargo-1.93.
+Preparing to unpack .../06-cargo-1.93_1.93.1+dfsg-0ubuntu6_arm64.deb ...
+Unpacking cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Selecting previously unselected package cargo.
+Preparing to unpack .../07-cargo_1.93.1ubuntu1_arm64.deb ...
+Unpacking cargo (1.93.1ubuntu1) ...
+Selecting previously unselected package dh-cargo-tools.
+Preparing to unpack .../08-dh-cargo-tools_33ubuntu3_all.deb ...
+Unpacking dh-cargo-tools (33ubuntu3) ...
+Selecting previously unselected package dh-cargo.
+Preparing to unpack .../09-dh-cargo_33ubuntu3_all.deb ...
+Unpacking dh-cargo (33ubuntu3) ...
+Selecting previously unselected package librust-unicode-ident-dev:arm64.
+Preparing to unpack .../10-librust-unicode-ident-dev_1.0.13-1_arm64.deb ...
+Unpacking librust-unicode-ident-dev:arm64 (1.0.13-1) ...
+Selecting previously unselected package librust-proc-macro2-dev:arm64.
+Preparing to unpack .../11-librust-proc-macro2-dev_1.0.101-1build1_arm64.deb ...
+Unpacking librust-proc-macro2-dev:arm64 (1.0.101-1build1) ...
+Selecting previously unselected package librust-quote-dev:arm64.
+Preparing to unpack .../12-librust-quote-dev_1.0.40-1_arm64.deb ...
+Unpacking librust-quote-dev:arm64 (1.0.40-1) ...
+Selecting previously unselected package librust-syn-dev:arm64.
+Preparing to unpack .../13-librust-syn-dev_2.0.105-1build1_arm64.deb ...
+Unpacking librust-syn-dev:arm64 (2.0.105-1build1) ...
+Selecting previously unselected package librust-thiserror-impl-dev:arm64.
+Preparing to unpack .../14-librust-thiserror-impl-dev_2.0.17-1_arm64.deb ...
+Unpacking librust-thiserror-impl-dev:arm64 (2.0.17-1) ...
+Selecting previously unselected package librust-thiserror-dev:arm64.
+Preparing to unpack .../15-librust-thiserror-dev_2.0.17-1_arm64.deb ...
+Unpacking librust-thiserror-dev:arm64 (2.0.17-1) ...
+Setting up dh-cargo-tools (33ubuntu3) ...
+Setting up libgit2-1.9:arm64 (1.9.1+ds-1ubuntu1.3) ...
+Setting up librust-unicode-ident-dev:arm64 (1.0.13-1) ...
+Setting up build-essential (12.12ubuntu2.26.04.2) ...
+Setting up libstd-rust-1.93:arm64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up libstd-rust-1.93-dev:arm64 (1.93.1+dfsg-0ubuntu6) ...
+Setting up librust-proc-macro2-dev:arm64 (1.0.101-1build1) ...
+Setting up rustc-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up librust-quote-dev:arm64 (1.0.40-1) ...
+Setting up librust-syn-dev:arm64 (2.0.105-1build1) ...
+Setting up cargo-1.93 (1.93.1+dfsg-0ubuntu6) ...
+Setting up rustc (1.93.1ubuntu1) ...
+Setting up librust-thiserror-impl-dev:arm64 (2.0.17-1) ...
+Setting up librust-thiserror-dev:arm64 (2.0.17-1) ...
+Setting up cargo (1.93.1ubuntu1) ...
+Setting up dh-cargo (33ubuntu3) ...
+Setting up patchsplit-build-deps (1.5.2-1~ubuntu26.04.1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
+Processing triggers for man-db (2.13.1-1build1) ...
+Not building database; man-db/auto-update is not 'true'.
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Running dpkg-buildpackage for https://github.com/zitzhen/patchsplit
+dpkg-buildpackage: info: source package patchsplit
+dpkg-buildpackage: info: source version 1.5.2-1~ubuntu26.04.1
+dpkg-buildpackage: info: source distribution resolute
+dpkg-buildpackage: info: source changed by Oliver <oliver@liuxiaozhen.dev>
+ dpkg-source --before-build .
+dpkg-buildpackage: info: host architecture arm64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   debian/rules override_dh_auto_configure
+make[1]: Entering directory '/tmp/tmp.pIFXcneBB2/source'
+debian cargo wrapper: UBUNTU_ENABLE_CARGO_AUDITABLE was unset, do not try to use it
+debian cargo wrapper: options, profiles, parallel, lto: ['parallel=4'] ['derivative.ubuntu', 'noudeb'] ['-j4'] 0
+debian cargo wrapper: rust_type, gnu_type: aarch64-unknown-linux-gnu, aarch64-linux-gnu
+debian cargo wrapper: unsetting RUSTFLAGS and assuming it will be (or already was) added to $CARGO_HOME/config.toml
+debian cargo wrapper: linking /usr/share/cargo/registry/* into /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/
+make[1]: Leaving directory '/tmp/tmp.pIFXcneBB2/source'
+   debian/rules override_dh_auto_build
+make[1]: Entering directory '/tmp/tmp.pIFXcneBB2/source'
+debian cargo wrapper: UBUNTU_ENABLE_CARGO_AUDITABLE was unset, do not try to use it
+debian cargo wrapper: options, profiles, parallel, lto: ['parallel=4'] ['derivative.ubuntu', 'noudeb'] ['-j4'] 0
+debian cargo wrapper: rust_type, gnu_type: aarch64-unknown-linux-gnu, aarch64-linux-gnu
+debian cargo wrapper: unsetting RUSTFLAGS and assuming it will be (or already was) added to $CARGO_HOME/config.toml
+debian cargo wrapper: running subprocess (['env', 'RUST_BACKTRACE=1', '/usr/lib/rust-1.93/bin/cargo', '-Zavoid-dev-deps', 'build', '--verbose', '--verbose', '-j4', '--target', 'aarch64-unknown-linux-gnu', '--release'],) {}
+warning: ignoring 'sbom' config, pass `-Zsbom` to enable it
+   Compiling proc-macro2 v1.0.101
+   Compiling unicode-ident v1.0.13
+   Compiling thiserror v2.0.17
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=build_script_build CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>:Alex Crichton <alex@alexcrichton.com>' CARGO_PKG_DESCRIPTION='A substitute implementation of the compiler'\''s `proc_macro` API to decouple token-based libraries from the procedural macro use case.' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=proc-macro2 CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/proc-macro2' CARGO_PKG_RUST_VERSION=1.56 CARGO_PKG_VERSION=1.0.101 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=101 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name build_script_build --edition=2021 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "nightly", "proc-macro", "span-locations"))' -C metadata=07a408afaf58c3dd -C extra-filename=-bf96694af84e9832 --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/build/proc-macro2-bf96694af84e9832 -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --cap-lints warn`
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=unicode_ident CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/unicode-ident-1.0.13 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/unicode-ident-1.0.13/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='Determine whether characters have the XID_Start or XID_Continue properties according to Unicode Standard Annex #31' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='(MIT OR Apache-2.0) AND Unicode-DFS-2016' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=unicode-ident CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/unicode-ident' CARGO_PKG_RUST_VERSION=1.31 CARGO_PKG_VERSION=1.0.13 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=13 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name unicode_ident --edition=2018 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/unicode-ident-1.0.13/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=c197114d0ad03623 -C extra-filename=-80c8ffdeec31a207 --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --cap-lints warn`
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=build_script_build CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='derive(Error)' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=thiserror CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/thiserror' CARGO_PKG_RUST_VERSION=1.61 CARGO_PKG_VERSION=2.0.17 CARGO_PKG_VERSION_MAJOR=2 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=17 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name build_script_build --edition=2021 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17/build.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type bin --emit=dep-info,link -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "std"))' -C metadata=817f692eaae62a49 -C extra-filename=-ef7c5ec82526051c --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/build/thiserror-ef7c5ec82526051c -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --cap-lints warn`
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CFG_FEATURE=default,proc-macro CARGO_CFG_PANIC=unwind CARGO_CFG_TARGET_ABI='' CARGO_CFG_TARGET_ARCH=aarch64 CARGO_CFG_TARGET_ENDIAN=little CARGO_CFG_TARGET_ENV=gnu CARGO_CFG_TARGET_FAMILY=unix CARGO_CFG_TARGET_FEATURE=neon CARGO_CFG_TARGET_HAS_ATOMIC=128,16,32,64,8,ptr CARGO_CFG_TARGET_OS=linux CARGO_CFG_TARGET_POINTER_WIDTH=64 CARGO_CFG_TARGET_VENDOR=unknown CARGO_CFG_UNIX='' CARGO_ENCODED_RUSTFLAGS='' CARGO_FEATURE_DEFAULT=1 CARGO_FEATURE_PROC_MACRO=1 CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>:Alex Crichton <alex@alexcrichton.com>' CARGO_PKG_DESCRIPTION='A substitute implementation of the compiler'\''s `proc_macro` API to decouple token-based libraries from the procedural macro use case.' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=proc-macro2 CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/proc-macro2' CARGO_PKG_RUST_VERSION=1.56 CARGO_PKG_VERSION=1.0.101 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=101 CARGO_PKG_VERSION_PRE='' DEBUG=true HOST=aarch64-unknown-linux-gnu LD_LIBRARY_PATH='/tmp/tmp.pIFXcneBB2/source/target/release:/tmp/tmp.pIFXcneBB2/source/target/release/deps:/usr/lib/rust-1.93/lib/rustlib/aarch64-unknown-linux-gnu/lib' NUM_JOBS=4 OPT_LEVEL=0 OUT_DIR=/tmp/tmp.pIFXcneBB2/source/target/release/build/proc-macro2-21dae375922fd078/out PROFILE=release RUSTC=rustc RUSTDOC=rustdoc TARGET=aarch64-unknown-linux-gnu /tmp/tmp.pIFXcneBB2/source/target/release/build/proc-macro2-bf96694af84e9832/build-script-build`
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(fuzzing)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(no_is_available)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(no_literal_byte_character)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(no_literal_c_string)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(no_source_text)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(proc_macro_span)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(proc_macro_span_file)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(proc_macro_span_location)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(procmacro2_backtrace)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(procmacro2_build_probe)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(procmacro2_nightly_testing)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(procmacro2_semver_exempt)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(randomize_layout)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(span_locations)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(super_unstable)
+[proc-macro2 1.0.101] cargo:rustc-check-cfg=cfg(wrap_proc_macro)
+[proc-macro2 1.0.101] cargo:rerun-if-changed=src/probe/proc_macro_span.rs
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CFG_FEATURE=default,std CARGO_CFG_PANIC=unwind CARGO_CFG_TARGET_ABI='' CARGO_CFG_TARGET_ARCH=aarch64 CARGO_CFG_TARGET_ENDIAN=little CARGO_CFG_TARGET_ENV=gnu CARGO_CFG_TARGET_FAMILY=unix CARGO_CFG_TARGET_FEATURE=neon CARGO_CFG_TARGET_HAS_ATOMIC=128,16,32,64,8,ptr CARGO_CFG_TARGET_OS=linux CARGO_CFG_TARGET_POINTER_WIDTH=64 CARGO_CFG_TARGET_VENDOR=unknown CARGO_CFG_UNIX='' CARGO_ENCODED_RUSTFLAGS='-Cdebuginfo=2-Cstrip=none--cap-lintswarn-Clinker=aarch64-linux-gnu-gcc-Clink-arg=-Wl,-Bsymbolic-functions-Clink-arg=-Wl,--package-metadata=%7B%22type%22:%22deb%22%2C%22os%22:%22ubuntu%22%2C%22name%22:%22patchsplit%22%2C%22version%22:%221.5.2-1~ubuntu26.04.1%22%2C%22architecture%22:%22arm64%22%7D-Clink-arg=-flto=auto-Clink-arg=-ffat-lto-objects-Clink-arg=-Wl,-z,relro--remap-path-prefix/tmp/tmp.pIFXcneBB2/source=/usr/share/cargo/registry/patchsplit-1.0.2--remap-path-prefix/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry=/usr/share/cargo/registry-Cforce-frame-pointers=yes' CARGO_FEATURE_DEFAULT=1 CARGO_FEATURE_STD=1 CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='derive(Error)' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=thiserror CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/thiserror' CARGO_PKG_RUST_VERSION=1.61 CARGO_PKG_VERSION=2.0.17 CARGO_PKG_VERSION_MAJOR=2 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=17 CARGO_PKG_VERSION_PRE='' DEBUG=true HOST=aarch64-unknown-linux-gnu LD_LIBRARY_PATH='/tmp/tmp.pIFXcneBB2/source/target/release:/tmp/tmp.pIFXcneBB2/source/target/release/deps:/usr/lib/rust-1.93/lib/rustlib/aarch64-unknown-linux-gnu/lib' NUM_JOBS=4 OPT_LEVEL=3 OUT_DIR=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/build/thiserror-07b652ab84f2512b/out PROFILE=release RUSTC=rustc RUSTDOC=rustdoc TARGET=aarch64-unknown-linux-gnu /tmp/tmp.pIFXcneBB2/source/target/release/build/thiserror-ef7c5ec82526051c/build-script-build`
+[thiserror 2.0.17] cargo:rerun-if-changed=build/probe.rs
+[thiserror 2.0.17] cargo:rustc-check-cfg=cfg(error_generic_member_access)
+[thiserror 2.0.17] cargo:rustc-check-cfg=cfg(thiserror_nightly_testing)
+[thiserror 2.0.17] cargo:rustc-check-cfg=cfg(thiserror_no_backtrace_type)
+[thiserror 2.0.17] cargo:rerun-if-env-changed=RUSTC_BOOTSTRAP
+[proc-macro2 1.0.101] cargo:rustc-cfg=wrap_proc_macro
+[proc-macro2 1.0.101] cargo:rerun-if-changed=src/probe/proc_macro_span_location.rs
+[proc-macro2 1.0.101] cargo:rustc-cfg=proc_macro_span_location
+[proc-macro2 1.0.101] cargo:rerun-if-changed=src/probe/proc_macro_span_file.rs
+[proc-macro2 1.0.101] cargo:rustc-cfg=proc_macro_span_file
+[proc-macro2 1.0.101] cargo:rerun-if-env-changed=RUSTC_BOOTSTRAP
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=proc_macro2 CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>:Alex Crichton <alex@alexcrichton.com>' CARGO_PKG_DESCRIPTION='A substitute implementation of the compiler'\''s `proc_macro` API to decouple token-based libraries from the procedural macro use case.' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=proc-macro2 CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/proc-macro2' CARGO_PKG_RUST_VERSION=1.56 CARGO_PKG_VERSION=1.0.101 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=101 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps OUT_DIR=/tmp/tmp.pIFXcneBB2/source/target/release/build/proc-macro2-21dae375922fd078/out rustc --crate-name proc_macro2 --edition=2021 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/proc-macro2-1.0.101/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "nightly", "proc-macro", "span-locations"))' -C metadata=c9d9118dd5f9df1a -C extra-filename=-0fca5768e5499237 --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern unicode_ident=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libunicode_ident-80c8ffdeec31a207.rmeta --cap-lints warn --cfg wrap_proc_macro --cfg proc_macro_span_location --cfg proc_macro_span_file --check-cfg 'cfg(fuzzing)' --check-cfg 'cfg(no_is_available)' --check-cfg 'cfg(no_literal_byte_character)' --check-cfg 'cfg(no_literal_c_string)' --check-cfg 'cfg(no_source_text)' --check-cfg 'cfg(proc_macro_span)' --check-cfg 'cfg(proc_macro_span_file)' --check-cfg 'cfg(proc_macro_span_location)' --check-cfg 'cfg(procmacro2_backtrace)' --check-cfg 'cfg(procmacro2_build_probe)' --check-cfg 'cfg(procmacro2_nightly_testing)' --check-cfg 'cfg(procmacro2_semver_exempt)' --check-cfg 'cfg(randomize_layout)' --check-cfg 'cfg(span_locations)' --check-cfg 'cfg(super_unstable)' --check-cfg 'cfg(wrap_proc_macro)'`
+   Compiling quote v1.0.40
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=quote CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/quote-1.0.40 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/quote-1.0.40/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='Quasi-quoting macro quote'\!'(...)' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=quote CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/quote' CARGO_PKG_RUST_VERSION=1.56 CARGO_PKG_VERSION=1.0.40 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=40 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name quote --edition=2018 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/quote-1.0.40/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --cfg 'feature="default"' --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "proc-macro"))' -C metadata=29c37a5014b5504a -C extra-filename=-c3f55911fba90337 --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern proc_macro2=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libproc_macro2-0fca5768e5499237.rmeta --cap-lints warn`
+   Compiling syn v2.0.105
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=syn CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='Parser for Rust source code' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=syn CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/syn' CARGO_PKG_RUST_VERSION=1.61 CARGO_PKG_VERSION=2.0.105 CARGO_PKG_VERSION_MAJOR=2 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=105 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name syn --edition=2021 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --cfg 'feature="clone-impls"' --cfg 'feature="default"' --cfg 'feature="derive"' --cfg 'feature="parsing"' --cfg 'feature="printing"' --cfg 'feature="proc-macro"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("clone-impls", "default", "derive", "extra-traits", "fold", "full", "parsing", "printing", "proc-macro", "visit", "visit-mut"))' -C metadata=c834bd0b5dbd0447 -C extra-filename=-9a3d6ade0563e03e --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern proc_macro2=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libproc_macro2-0fca5768e5499237.rmeta --extern quote=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libquote-c3f55911fba90337.rmeta --extern unicode_ident=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libunicode_ident-80c8ffdeec31a207.rmeta --cap-lints warn`
+warning: lint `repr_transparent_external_private_fields` has been renamed to `repr_transparent_non_zst_fields`
+   --> /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105/src/token.rs:146:28
+    |
+146 |     #[allow(unknown_lints, repr_transparent_external_private_fields)] // False positive: https://github.com/rust-lang/rust/issues/78586#i...
+    |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: use the new name: `repr_transparent_non_zst_fields`
+    |
+    = note: `#[warn(renamed_and_removed_lints)]` on by default
+
+warning: lint `repr_transparent_external_private_fields` has been renamed to `repr_transparent_non_zst_fields`
+   --> /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105/src/token.rs:327:36
+    |
+327 |               #[allow(unknown_lints, repr_transparent_external_private_fields)] // False positive: https://github.com/rust-lang/rust/issues...
+    |                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: use the new name: `repr_transparent_non_zst_fields`
+...
+521 | / define_punctuation_structs! {
+522 | |     "_" pub struct Underscore/1 /// wildcard patterns, inferred types, unnamed items in constants, extern crates, use declarations, and d...
+523 | | }
+    | |_- in this macro invocation
+    |
+    = note: this warning originates in the macro `define_punctuation_structs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: lint `repr_transparent_external_private_fields` has been renamed to `repr_transparent_non_zst_fields`
+   --> /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105/src/token.rs:327:36
+    |
+327 |               #[allow(unknown_lints, repr_transparent_external_private_fields)] // False positive: https://github.com/rust-lang/rust/issues...
+    |                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: use the new name: `repr_transparent_non_zst_fields`
+...
+748 | / define_punctuation! {
+749 | |     "&"           pub struct And/1        /// bitwise and logical AND, borrow, references, reference patterns
+750 | |     "&&"          pub struct AndAnd/2     /// lazy AND, borrow, references, reference patterns
+751 | |     "&="          pub struct AndEq/2      /// bitwise AND assignment
+...   |
+794 | |     "~"           pub struct Tilde/1      /// unused since before Rust 1.0
+795 | | }
+    | |_- in this macro invocation
+    |
+    = note: this warning originates in the macro `define_punctuation_structs` which comes from the expansion of the macro `define_punctuation` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unused import: `Token`
+ --> /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/syn-2.0.105/src/scan_expr.rs:4:81
+  |
+4 | use syn::{AngleBracketedGenericArguments, BinOp, Expr, ExprPath, Lifetime, Lit, Token, Type};
+  |                                                                                 ^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `syn` (lib) generated 49 warnings (45 duplicates)
+   Compiling thiserror-impl v2.0.17
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=thiserror_impl CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-impl-2.0.17 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-impl-2.0.17/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='Implementation detail of the `thiserror` crate' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=thiserror-impl CARGO_PKG_README='' CARGO_PKG_REPOSITORY='https://github.com/dtolnay/thiserror' CARGO_PKG_RUST_VERSION=1.61 CARGO_PKG_VERSION=2.0.17 CARGO_PKG_VERSION_MAJOR=2 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=17 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name thiserror_impl --edition=2021 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-impl-2.0.17/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type proc-macro --emit=dep-info,link -C prefer-dynamic -C embed-bitcode=no -C debuginfo=2 -C debug-assertions=off --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=23f91a69b464154c -C extra-filename=-41af9c86fe17bd42 --out-dir /tmp/tmp.pIFXcneBB2/source/target/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern proc_macro2=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libproc_macro2-0fca5768e5499237.rlib --extern quote=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libquote-c3f55911fba90337.rlib --extern syn=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libsyn-9a3d6ade0563e03e.rlib --extern proc_macro --cap-lints warn`
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=thiserror CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17 CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17/Cargo.toml CARGO_PKG_AUTHORS='David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='derive(Error)' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=thiserror CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/dtolnay/thiserror' CARGO_PKG_RUST_VERSION=1.61 CARGO_PKG_VERSION=2.0.17 CARGO_PKG_VERSION_MAJOR=2 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=17 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps OUT_DIR=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/build/thiserror-07b652ab84f2512b/out rustc --crate-name thiserror --edition=2021 /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry/thiserror-2.0.17/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no -C debuginfo=2 --cfg 'feature="default"' --cfg 'feature="std"' --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values("default", "std"))' -C metadata=a861fffd1997d383 -C extra-filename=-8843ae470a6bb447 --out-dir /tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps --target aarch64-unknown-linux-gnu -L dependency=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern thiserror_impl=/tmp/tmp.pIFXcneBB2/source/target/release/deps/libthiserror_impl-41af9c86fe17bd42.so --cap-lints warn -C debuginfo=2 -C strip=none --cap-lints warn -C linker=aarch64-linux-gnu-gcc -C link-arg=-Wl,-Bsymbolic-functions -C 'link-arg=-Wl,--package-metadata=%7B%22type%22:%22deb%22%2C%22os%22:%22ubuntu%22%2C%22name%22:%22patchsplit%22%2C%22version%22:%221.5.2-1~ubuntu26.04.1%22%2C%22architecture%22:%22arm64%22%7D' -C link-arg=-flto=auto -C link-arg=-ffat-lto-objects -C link-arg=-Wl,-z,relro --remap-path-prefix /tmp/tmp.pIFXcneBB2/source=/usr/share/cargo/registry/patchsplit-1.0.2 --remap-path-prefix /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry=/usr/share/cargo/registry -Cforce-frame-pointers=yes --check-cfg 'cfg(error_generic_member_access)' --check-cfg 'cfg(thiserror_nightly_testing)' --check-cfg 'cfg(thiserror_no_backtrace_type)'`
+   Compiling patchsplit v1.5.2 (/tmp/tmp.pIFXcneBB2/source)
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_CRATE_NAME=patchsplit CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/Cargo.toml CARGO_PKG_AUTHORS='' CARGO_PKG_DESCRIPTION='Download a GitHub PR patch and split it into per-commit patch files.' CARGO_PKG_HOMEPAGE='https://github.com/zitzhen/patchsplit' CARGO_PKG_LICENSE=MIT CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=patchsplit CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/zitzhen/patchsplit' CARGO_PKG_RUST_VERSION='' CARGO_PKG_VERSION=1.5.2 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=5 CARGO_PKG_VERSION_PATCH=2 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_SBOM_PATH='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name patchsplit --edition=2021 src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no -C debuginfo=2 --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=81308b285a030c40 -C extra-filename=-d7ad9ceb776e9e9a --out-dir /tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps --target aarch64-unknown-linux-gnu -L dependency=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern thiserror=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps/libthiserror-8843ae470a6bb447.rmeta -C debuginfo=2 -C strip=none --cap-lints warn -C linker=aarch64-linux-gnu-gcc -C link-arg=-Wl,-Bsymbolic-functions -C 'link-arg=-Wl,--package-metadata=%7B%22type%22:%22deb%22%2C%22os%22:%22ubuntu%22%2C%22name%22:%22patchsplit%22%2C%22version%22:%221.5.2-1~ubuntu26.04.1%22%2C%22architecture%22:%22arm64%22%7D' -C link-arg=-flto=auto -C link-arg=-ffat-lto-objects -C link-arg=-Wl,-z,relro --remap-path-prefix /tmp/tmp.pIFXcneBB2/source=/usr/share/cargo/registry/patchsplit-1.0.2 --remap-path-prefix /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry=/usr/share/cargo/registry -Cforce-frame-pointers=yes`
+     Running `CARGO=/usr/lib/rust-1.93/bin/cargo CARGO_BIN_NAME=patchsplit CARGO_CRATE_NAME=patchsplit CARGO_MANIFEST_DIR=/tmp/tmp.pIFXcneBB2/source CARGO_MANIFEST_PATH=/tmp/tmp.pIFXcneBB2/source/Cargo.toml CARGO_PKG_AUTHORS='' CARGO_PKG_DESCRIPTION='Download a GitHub PR patch and split it into per-commit patch files.' CARGO_PKG_HOMEPAGE='https://github.com/zitzhen/patchsplit' CARGO_PKG_LICENSE=MIT CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=patchsplit CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/zitzhen/patchsplit' CARGO_PKG_RUST_VERSION='' CARGO_PKG_VERSION=1.5.2 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=5 CARGO_PKG_VERSION_PATCH=2 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_SBOM_PATH='' LD_LIBRARY_PATH=/tmp/tmp.pIFXcneBB2/source/target/release/deps rustc --crate-name patchsplit --edition=2021 src/main.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat --crate-type bin --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no -C debuginfo=2 --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=e6d74b67a674fe74 -C extra-filename=-0c48fce249c37fca --out-dir /tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps --target aarch64-unknown-linux-gnu -L dependency=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps -L dependency=/tmp/tmp.pIFXcneBB2/source/target/release/deps --extern patchsplit=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps/libpatchsplit-d7ad9ceb776e9e9a.rlib --extern thiserror=/tmp/tmp.pIFXcneBB2/source/target/aarch64-unknown-linux-gnu/release/deps/libthiserror-8843ae470a6bb447.rlib -C debuginfo=2 -C strip=none --cap-lints warn -C linker=aarch64-linux-gnu-gcc -C link-arg=-Wl,-Bsymbolic-functions -C 'link-arg=-Wl,--package-metadata=%7B%22type%22:%22deb%22%2C%22os%22:%22ubuntu%22%2C%22name%22:%22patchsplit%22%2C%22version%22:%221.5.2-1~ubuntu26.04.1%22%2C%22architecture%22:%22arm64%22%7D' -C link-arg=-flto=auto -C link-arg=-ffat-lto-objects -C link-arg=-Wl,-z,relro --remap-path-prefix /tmp/tmp.pIFXcneBB2/source=/usr/share/cargo/registry/patchsplit-1.0.2 --remap-path-prefix /tmp/tmp.pIFXcneBB2/source/debian/cargo_registry=/usr/share/cargo/registry -Cforce-frame-pointers=yes`
+    Finished `release` profile [optimized + debuginfo] target(s) in 7.32s
+make[1]: Leaving directory '/tmp/tmp.pIFXcneBB2/source'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: Entering directory '/tmp/tmp.pIFXcneBB2/source'
+install -Dm755 target/aarch64-unknown-linux-gnu/release/patchsplit \
+	debian/patchsplit/usr/bin/patchsplit
+make[1]: Leaving directory '/tmp/tmp.pIFXcneBB2/source'
+   dh_installdocs
+   dh_installchangelogs
+   debian/rules override_dh_installman
+make[1]: Entering directory '/tmp/tmp.pIFXcneBB2/source'
+dh_installman debian/patchsplit.1
+make[1]: Leaving directory '/tmp/tmp.pIFXcneBB2/source'
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_dwz -a
+   dh_strip -a
+075cec522dc114647a40defa27aed782335d9c40
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'patchsplit' in '../patchsplit_1.5.2-1~ubuntu26.04.1_arm64.deb'.
+dpkg-deb: building package 'patchsplit-dbgsym' in 'debian/.debhelper/scratch-space/build-patchsplit/patchsplit-dbgsym_1.5.2-1~ubuntu26.04.1_arm64.deb'.
+	Renaming patchsplit-dbgsym_1.5.2-1~ubuntu26.04.1_arm64.deb to patchsplit-dbgsym_1.5.2-1~ubuntu26.04.1_arm64.ddeb
+ dpkg-genbuildinfo --build=binary -O../patchsplit_1.5.2-1~ubuntu26.04.1_arm64.buildinfo
+ dpkg-genchanges --build=binary -O../patchsplit_1.5.2-1~ubuntu26.04.1_arm64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+Built patchsplit_1.5.2-1~ubuntu26.04.1_arm64.deb
+--------------------------------------------------------------------------
+ref      : (default branch)
+source   : 6b949efabb8c3c2c6cedda95fd186502029be773
+finished : 2026-12-31 18:56:28 UTC
+exit     : 0
